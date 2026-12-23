@@ -2,7 +2,7 @@
 """Baut dist/HatchAnEgg.rbxlx aus den Luau-Quellen unter src/.
 
 Das Skript erzeugt eine vollstaendige Roblox-Place-Datei (XML, Version 4) mit
-alle wichtigen Services. Die Welt selbst wird zur Laufzeit von GameServer
+allen wichtigen Services. Die Welt selbst wird zur Laufzeit von GameServer
 per Instance.new gebaut, deshalb bleibt die XML klein.
 
 Zuordnung der Quellen:
